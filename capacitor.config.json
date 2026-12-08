@@ -1,0 +1,11 @@
+{
+  "appId": "uz.smartkids.games",
+  "appName": "SMART KIDS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
